@@ -1,0 +1,24 @@
+{"id":"c0_0","source":"synthetic","text":"The firm reported a loss this quarter.","label":"negative","split":"train"}
+{"id":"c0_1","source":"synthetic","text":"Sales fell below the forecast.","label":"negative","split":"train"}
+{"id":"c0_2","source":"synthetic","text":"Demand weakened across the region.","label":"negative","split":"train"}
+{"id":"c0_3","source":"synthetic","text":"High costs reduced profit.","label":"negative","split":"train"}
+{"id":"c0_4","source":"synthetic","text":"Rising interest rate pressure squeezed margins.","label":"negative","split":"train"}
+{"id":"c0_5","source":"synthetic","text":"亏损扩大，经营承压。","label":"negative","split":"train"}
+{"id":"c0_6","source":"synthetic","text":"市场需求疲软，销售额下跌。","label":"negative","split":"val"}
+{"id":"c0_7","source":"synthetic","text":"The loss more than doubled.","label":"negative","split":"test"}
+{"id":"c1_0","source":"synthetic","text":"Profit remained unchanged.","label":"neutral","split":"train"}
+{"id":"c1_1","source":"synthetic","text":"Sales were in line with guidance.","label":"neutral","split":"train"}
+{"id":"c1_2","source":"synthetic","text":"The demand survey comes out tomorrow.","label":"neutral","split":"train"}
+{"id":"c1_3","source":"synthetic","text":"Costs held steady this month.","label":"neutral","split":"train"}
+{"id":"c1_4","source":"synthetic","text":"The interest rate stayed at two percent.","label":"neutral","split":"train"}
+{"id":"c1_5","source":"synthetic","text":"年度利润与上年持平。","label":"neutral","split":"train"}
+{"id":"c1_6","source":"synthetic","text":"该企业公布销售额数据。","label":"neutral","split":"val"}
+{"id":"c1_7","source":"synthetic","text":"The earnings report is due on Friday.","label":"neutral","split":"test"}
+{"id":"c2_0","source":"synthetic","text":"Profit exceeded expectations.","label":"positive","split":"train"}
+{"id":"c2_1","source":"synthetic","text":"Sales increased after the launch.","label":"positive","split":"train"}
+{"id":"c2_2","source":"synthetic","text":"Demand grew strongly.","label":"positive","split":"train"}
+{"id":"c2_3","source":"synthetic","text":"Lower costs lifted profit.","label":"positive","split":"train"}
+{"id":"c2_4","source":"synthetic","text":"The interest rate cut helped borrowers.","label":"positive","split":"train"}
+{"id":"c2_5","source":"synthetic","text":"销售额显著增长。","label":"positive","split":"train"}
+{"id":"c2_6","source":"synthetic","text":"公司利润创下新高。","label":"positive","split":"val"}
+{"id":"c2_7","source":"synthetic","text":"The business returned to profit.","label":"positive","split":"test"}

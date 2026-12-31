@@ -1,0 +1,16 @@
+{"head":"profit","relation":"measures","tail":"earnings","confidence":0.9}
+{"head":"earnings","relation":"reported in","tail":"income statement","confidence":0.9}
+{"head":"sales","relation":"generate","tail":"revenue","confidence":0.9}
+{"head":"revenue","relation":"affects","tail":"earnings","confidence":0.9}
+{"head":"loss","relation":"reduces","tail":"equity","confidence":0.9}
+{"head":"equity","relation":"part of","tail":"balance sheet","confidence":0.9}
+{"head":"demand","relation":"affects","tail":"sales","confidence":0.9}
+{"head":"interest rate","relation":"affects","tail":"borrowing","confidence":0.9}
+{"head":"borrowing","relation":"funds","tail":"investment","confidence":0.9}
+{"head":"costs","relation":"affect","tail":"profit","confidence":0.9}
+{"head":"利润","relation":"计入","tail":"利润表","confidence":0.9}
+{"head":"利润表","relation":"属于","tail":"财务报表","confidence":0.9}
+{"head":"需求","relation":"影响","tail":"销售额","confidence":0.9}
+{"head":"销售额","relation":"影响","tail":"利润","confidence":0.9}
+{"head":"亏损","relation":"减少","tail":"净资产","confidence":0.9}
+{"head":"净资产","relation":"属于","tail":"资产负债表","confidence":0.9}

@@ -1,0 +1,108 @@
+{"id":"r0_0_0","qid":"Q0_0","target":"negative","split":"train","text":"Region 1, bulletin 1. The firm reported a loss this quarter.","rel":2}
+{"id":"r0_0_1","qid":"Q0_0","target":"negative","split":"train","text":"Region 1, bulletin 2. Sales were in line with guidance.","rel":0}
+{"id":"r0_0_2","qid":"Q0_0","target":"negative","split":"train","text":"Region 1, bulletin 3. Demand grew strongly.","rel":0}
+{"id":"r0_0_3","qid":"Q0_0","target":"negative","split":"train","text":"Region 1, bulletin 4. High costs reduced profit.","rel":1}
+{"id":"r0_0_4","qid":"Q0_0","target":"negative","split":"train","text":"Region 1, bulletin 5. The interest rate stayed at two percent.","rel":0}
+{"id":"r0_0_5","qid":"Q0_0","target":"negative","split":"train","text":"Region 1, bulletin 6. 销售额显著增长。","rel":0}
+{"id":"r0_0_6","qid":"Q0_0","target":"negative","split":"train","text":"Region 1, bulletin 7. 市场需求疲软，销售额下跌。","rel":1}
+{"id":"r0_0_7","qid":"Q0_0","target":"negative","split":"train","text":"Region 1, bulletin 8. The earnings report is due on Friday.","rel":0}
+{"id":"r0_0_8","qid":"Q0_0","target":"negative","split":"train","text":"Region 1, bulletin 9. Profit exceeded expectations.","rel":0}
+{"id":"r0_0_9","qid":"Q0_0","target":"negative","split":"train","text":"Region 1, bulletin 10. Sales fell below the forecast.","rel":1}
+{"id":"r0_0_10","qid":"Q0_0","target":"negative","split":"train","text":"Region 1, bulletin 11. The demand survey comes out tomorrow.","rel":0}
+{"id":"r0_0_11","qid":"Q0_0","target":"negative","split":"train","text":"Region 1, bulletin 12. Lower costs lifted profit.","rel":0}
+{"id":"r0_1_0","qid":"Q0_1","target":"neutral","split":"train","text":"Region 1, bulletin 1. The firm reported a loss this quarter.","rel":0}
+{"id":"r0_1_1","qid":"Q0_1","target":"neutral","split":"train","text":"Region 1, bulletin 2. Sales were in line with guidance.","rel":2}
+{"id":"r0_1_2","qid":"Q0_1","target":"neutral","split":"train","text":"Region 1, bulletin 3. Demand grew strongly.","rel":0}
+{"id":"r0_1_3","qid":"Q0_1","target":"neutral","split":"train","text":"Region 1, bulletin 4. High costs reduced profit.","rel":0}
+{"id":"r0_1_4","qid":"Q0_1","target":"neutral","split":"train","text":"Region 1, bulletin 5. The interest rate stayed at two percent.","rel":1}
+{"id":"r0_1_5","qid":"Q0_1","target":"neutral","split":"train","text":"Region 1, bulletin 6. 销售额显著增长。","rel":0}
+{"id":"r0_1_6","qid":"Q0_1","target":"neutral","split":"train","text":"Region 1, bulletin 7. 市场需求疲软，销售额下跌。","rel":0}
+{"id":"r0_1_7","qid":"Q0_1","target":"neutral","split":"train","text":"Region 1, bulletin 8. The earnings report is due on Friday.","rel":1}
+{"id":"r0_1_8","qid":"Q0_1","target":"neutral","split":"train","text":"Region 1, bulletin 9. Profit exceeded expectations.","rel":0}
+{"id":"r0_1_9","qid":"Q0_1","target":"neutral","split":"train","text":"Region 1, bulletin 10. Sales fell below the forecast.","rel":0}
+{"id":"r0_1_10","qid":"Q0_1","target":"neutral","split":"train","text":"Region 1, bulletin 11. The demand survey comes out tomorrow.","rel":1}
+{"id":"r0_1_11","qid":"Q0_1","target":"neutral","split":"train","text":"Region 1, bulletin 12. Lower costs lifted profit.","rel":0}
+{"id":"r0_2_0","qid":"Q0_2","target":"positive","split":"train","text":"Region 1, bulletin 1. The firm reported a loss this quarter.","rel":0}
+{"id":"r0_2_1","qid":"Q0_2","target":"positive","split":"train","text":"Region 1, bulletin 2. Sales were in line with guidance.","rel":0}
+{"id":"r0_2_2","qid":"Q0_2","target":"positive","split":"train","text":"Region 1, bulletin 3. Demand grew strongly.","rel":2}
+{"id":"r0_2_3","qid":"Q0_2","target":"positive","split":"train","text":"Region 1, bulletin 4. High costs reduced profit.","rel":0}
+{"id":"r0_2_4","qid":"Q0_2","target":"positive","split":"train","text":"Region 1, bulletin 5. The interest rate stayed at two percent.","rel":0}
+{"id":"r0_2_5","qid":"Q0_2","target":"positive","split":"train","text":"Region 1, bulletin 6. 销售额显著增长。","rel":1}
+{"id":"r0_2_6","qid":"Q0_2","target":"positive","split":"train","text":"Region 1, bulletin 7. 市场需求疲软，销售额下跌。","rel":0}
+{"id":"r0_2_7","qid":"Q0_2","target":"positive","split":"train","text":"Region 1, bulletin 8. The earnings report is due on Friday.","rel":0}
+{"id":"r0_2_8","qid":"Q0_2","target":"positive","split":"train","text":"Region 1, bulletin 9. Profit exceeded expectations.","rel":1}
+{"id":"r0_2_9","qid":"Q0_2","target":"positive","split":"train","text":"Region 1, bulletin 10. Sales fell below the forecast.","rel":0}
+{"id":"r0_2_10","qid":"Q0_2","target":"positive","split":"train","text":"Region 1, bulletin 11. The demand survey comes out tomorrow.","rel":0}
+{"id":"r0_2_11","qid":"Q0_2","target":"positive","split":"train","text":"Region 1, bulletin 12. Lower costs lifted profit.","rel":1}
+{"id":"r1_0_0","qid":"Q1_0","target":"negative","split":"val","text":"Region 2, bulletin 1. Demand weakened across the region.","rel":2}
+{"id":"r1_0_1","qid":"Q1_0","target":"negative","split":"val","text":"Region 2, bulletin 2. Costs held steady this month.","rel":0}
+{"id":"r1_0_2","qid":"Q1_0","target":"negative","split":"val","text":"Region 2, bulletin 3. The interest rate cut helped borrowers.","rel":0}
+{"id":"r1_0_3","qid":"Q1_0","target":"negative","split":"val","text":"Region 2, bulletin 4. 亏损扩大，经营承压。","rel":1}
+{"id":"r1_0_4","qid":"Q1_0","target":"negative","split":"val","text":"Region 2, bulletin 5. 该企业公布销售额数据。","rel":0}
+{"id":"r1_0_5","qid":"Q1_0","target":"negative","split":"val","text":"Region 2, bulletin 6. The business returned to profit.","rel":0}
+{"id":"r1_0_6","qid":"Q1_0","target":"negative","split":"val","text":"Region 2, bulletin 7. The firm reported a loss this quarter.","rel":1}
+{"id":"r1_0_7","qid":"Q1_0","target":"negative","split":"val","text":"Region 2, bulletin 8. Sales were in line with guidance.","rel":0}
+{"id":"r1_0_8","qid":"Q1_0","target":"negative","split":"val","text":"Region 2, bulletin 9. Demand grew strongly.","rel":0}
+{"id":"r1_0_9","qid":"Q1_0","target":"negative","split":"val","text":"Region 2, bulletin 10. High costs reduced profit.","rel":1}
+{"id":"r1_0_10","qid":"Q1_0","target":"negative","split":"val","text":"Region 2, bulletin 11. The interest rate stayed at two percent.","rel":0}
+{"id":"r1_0_11","qid":"Q1_0","target":"negative","split":"val","text":"Region 2, bulletin 12. 销售额显著增长。","rel":0}
+{"id":"r1_1_0","qid":"Q1_1","target":"neutral","split":"val","text":"Region 2, bulletin 1. Demand weakened across the region.","rel":0}
+{"id":"r1_1_1","qid":"Q1_1","target":"neutral","split":"val","text":"Region 2, bulletin 2. Costs held steady this month.","rel":2}
+{"id":"r1_1_2","qid":"Q1_1","target":"neutral","split":"val","text":"Region 2, bulletin 3. The interest rate cut helped borrowers.","rel":0}
+{"id":"r1_1_3","qid":"Q1_1","target":"neutral","split":"val","text":"Region 2, bulletin 4. 亏损扩大，经营承压。","rel":0}
+{"id":"r1_1_4","qid":"Q1_1","target":"neutral","split":"val","text":"Region 2, bulletin 5. 该企业公布销售额数据。","rel":1}
+{"id":"r1_1_5","qid":"Q1_1","target":"neutral","split":"val","text":"Region 2, bulletin 6. The business returned to profit.","rel":0}
+{"id":"r1_1_6","qid":"Q1_1","target":"neutral","split":"val","text":"Region 2, bulletin 7. The firm reported a loss this quarter.","rel":0}
+{"id":"r1_1_7","qid":"Q1_1","target":"neutral","split":"val","text":"Region 2, bulletin 8. Sales were in line with guidance.","rel":1}
+{"id":"r1_1_8","qid":"Q1_1","target":"neutral","split":"val","text":"Region 2, bulletin 9. Demand grew strongly.","rel":0}
+{"id":"r1_1_9","qid":"Q1_1","target":"neutral","split":"val","text":"Region 2, bulletin 10. High costs reduced profit.","rel":0}
+{"id":"r1_1_10","qid":"Q1_1","target":"neutral","split":"val","text":"Region 2, bulletin 11. The interest rate stayed at two percent.","rel":1}
+{"id":"r1_1_11","qid":"Q1_1","target":"neutral","split":"val","text":"Region 2, bulletin 12. 销售额显著增长。","rel":0}
+{"id":"r1_2_0","qid":"Q1_2","target":"positive","split":"val","text":"Region 2, bulletin 1. Demand weakened across the region.","rel":0}
+{"id":"r1_2_1","qid":"Q1_2","target":"positive","split":"val","text":"Region 2, bulletin 2. Costs held steady this month.","rel":0}
+{"id":"r1_2_2","qid":"Q1_2","target":"positive","split":"val","text":"Region 2, bulletin 3. The interest rate cut helped borrowers.","rel":2}
+{"id":"r1_2_3","qid":"Q1_2","target":"positive","split":"val","text":"Region 2, bulletin 4. 亏损扩大，经营承压。","rel":0}
+{"id":"r1_2_4","qid":"Q1_2","target":"positive","split":"val","text":"Region 2, bulletin 5. 该企业公布销售额数据。","rel":0}
+{"id":"r1_2_5","qid":"Q1_2","target":"positive","split":"val","text":"Region 2, bulletin 6. The business returned to profit.","rel":1}
+{"id":"r1_2_6","qid":"Q1_2","target":"positive","split":"val","text":"Region 2, bulletin 7. The firm reported a loss this quarter.","rel":0}
+{"id":"r1_2_7","qid":"Q1_2","target":"positive","split":"val","text":"Region 2, bulletin 8. Sales were in line with guidance.","rel":0}
+{"id":"r1_2_8","qid":"Q1_2","target":"positive","split":"val","text":"Region 2, bulletin 9. Demand grew strongly.","rel":1}
+{"id":"r1_2_9","qid":"Q1_2","target":"positive","split":"val","text":"Region 2, bulletin 10. High costs reduced profit.","rel":0}
+{"id":"r1_2_10","qid":"Q1_2","target":"positive","split":"val","text":"Region 2, bulletin 11. The interest rate stayed at two percent.","rel":0}
+{"id":"r1_2_11","qid":"Q1_2","target":"positive","split":"val","text":"Region 2, bulletin 12. 销售额显著增长。","rel":1}
+{"id":"r2_0_0","qid":"Q2_0","target":"negative","split":"test","text":"Region 3, bulletin 1. Rising interest rate pressure squeezed margins.","rel":2}
+{"id":"r2_0_1","qid":"Q2_0","target":"negative","split":"test","text":"Region 3, bulletin 2. 年度利润与上年持平。","rel":0}
+{"id":"r2_0_2","qid":"Q2_0","target":"negative","split":"test","text":"Region 3, bulletin 3. 公司利润创下新高。","rel":0}
+{"id":"r2_0_3","qid":"Q2_0","target":"negative","split":"test","text":"Region 3, bulletin 4. The loss more than doubled.","rel":1}
+{"id":"r2_0_4","qid":"Q2_0","target":"negative","split":"test","text":"Region 3, bulletin 5. Profit remained unchanged.","rel":0}
+{"id":"r2_0_5","qid":"Q2_0","target":"negative","split":"test","text":"Region 3, bulletin 6. Sales increased after the launch.","rel":0}
+{"id":"r2_0_6","qid":"Q2_0","target":"negative","split":"test","text":"Region 3, bulletin 7. Demand weakened across the region.","rel":1}
+{"id":"r2_0_7","qid":"Q2_0","target":"negative","split":"test","text":"Region 3, bulletin 8. Costs held steady this month.","rel":0}
+{"id":"r2_0_8","qid":"Q2_0","target":"negative","split":"test","text":"Region 3, bulletin 9. The interest rate cut helped borrowers.","rel":0}
+{"id":"r2_0_9","qid":"Q2_0","target":"negative","split":"test","text":"Region 3, bulletin 10. 亏损扩大，经营承压。","rel":1}
+{"id":"r2_0_10","qid":"Q2_0","target":"negative","split":"test","text":"Region 3, bulletin 11. 该企业公布销售额数据。","rel":0}
+{"id":"r2_0_11","qid":"Q2_0","target":"negative","split":"test","text":"Region 3, bulletin 12. The business returned to profit.","rel":0}
+{"id":"r2_1_0","qid":"Q2_1","target":"neutral","split":"test","text":"Region 3, bulletin 1. Rising interest rate pressure squeezed margins.","rel":0}
+{"id":"r2_1_1","qid":"Q2_1","target":"neutral","split":"test","text":"Region 3, bulletin 2. 年度利润与上年持平。","rel":2}
+{"id":"r2_1_2","qid":"Q2_1","target":"neutral","split":"test","text":"Region 3, bulletin 3. 公司利润创下新高。","rel":0}
+{"id":"r2_1_3","qid":"Q2_1","target":"neutral","split":"test","text":"Region 3, bulletin 4. The loss more than doubled.","rel":0}
+{"id":"r2_1_4","qid":"Q2_1","target":"neutral","split":"test","text":"Region 3, bulletin 5. Profit remained unchanged.","rel":1}
+{"id":"r2_1_5","qid":"Q2_1","target":"neutral","split":"test","text":"Region 3, bulletin 6. Sales increased after the launch.","rel":0}
+{"id":"r2_1_6","qid":"Q2_1","target":"neutral","split":"test","text":"Region 3, bulletin 7. Demand weakened across the region.","rel":0}
+{"id":"r2_1_7","qid":"Q2_1","target":"neutral","split":"test","text":"Region 3, bulletin 8. Costs held steady this month.","rel":1}
+{"id":"r2_1_8","qid":"Q2_1","target":"neutral","split":"test","text":"Region 3, bulletin 9. The interest rate cut helped borrowers.","rel":0}
+{"id":"r2_1_9","qid":"Q2_1","target":"neutral","split":"test","text":"Region 3, bulletin 10. 亏损扩大，经营承压。","rel":0}
+{"id":"r2_1_10","qid":"Q2_1","target":"neutral","split":"test","text":"Region 3, bulletin 11. 该企业公布销售额数据。","rel":1}
+{"id":"r2_1_11","qid":"Q2_1","target":"neutral","split":"test","text":"Region 3, bulletin 12. The business returned to profit.","rel":0}
+{"id":"r2_2_0","qid":"Q2_2","target":"positive","split":"test","text":"Region 3, bulletin 1. Rising interest rate pressure squeezed margins.","rel":0}
+{"id":"r2_2_1","qid":"Q2_2","target":"positive","split":"test","text":"Region 3, bulletin 2. 年度利润与上年持平。","rel":0}
+{"id":"r2_2_2","qid":"Q2_2","target":"positive","split":"test","text":"Region 3, bulletin 3. 公司利润创下新高。","rel":2}
+{"id":"r2_2_3","qid":"Q2_2","target":"positive","split":"test","text":"Region 3, bulletin 4. The loss more than doubled.","rel":0}
+{"id":"r2_2_4","qid":"Q2_2","target":"positive","split":"test","text":"Region 3, bulletin 5. Profit remained unchanged.","rel":0}
+{"id":"r2_2_5","qid":"Q2_2","target":"positive","split":"test","text":"Region 3, bulletin 6. Sales increased after the launch.","rel":1}
+{"id":"r2_2_6","qid":"Q2_2","target":"positive","split":"test","text":"Region 3, bulletin 7. Demand weakened across the region.","rel":0}
+{"id":"r2_2_7","qid":"Q2_2","target":"positive","split":"test","text":"Region 3, bulletin 8. Costs held steady this month.","rel":0}
+{"id":"r2_2_8","qid":"Q2_2","target":"positive","split":"test","text":"Region 3, bulletin 9. The interest rate cut helped borrowers.","rel":1}
+{"id":"r2_2_9","qid":"Q2_2","target":"positive","split":"test","text":"Region 3, bulletin 10. 亏损扩大，经营承压。","rel":0}
+{"id":"r2_2_10","qid":"Q2_2","target":"positive","split":"test","text":"Region 3, bulletin 11. 该企业公布销售额数据。","rel":0}
+{"id":"r2_2_11","qid":"Q2_2","target":"positive","split":"test","text":"Region 3, bulletin 12. The business returned to profit.","rel":1}

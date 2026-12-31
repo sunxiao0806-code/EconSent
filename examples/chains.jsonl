@@ -1,0 +1,18 @@
+{"id":"c0_0","events":[{"stage":"result","anchor":"loss","sentiment":"negative","evidence":"The firm reported a loss this quarter."}],"links":[]}
+{"id":"c0_1","events":[{"stage":"result","anchor":"Sales","sentiment":"negative","evidence":"Sales fell below the forecast."}],"links":[]}
+{"id":"c0_2","events":[{"stage":"result","anchor":"Demand","sentiment":"negative","evidence":"Demand weakened across the region."}],"links":[]}
+{"id":"c0_3","events":[{"stage":"trigger","anchor":"costs","evidence":"High costs","sentiment":"negative"},{"stage":"result","anchor":"profit","evidence":"reduced profit","sentiment":"negative"}],"links":[{"src":0,"dst":1,"type":"causal","evidence":"High costs reduced profit"}]}
+{"id":"c0_4","events":[{"stage":"result","anchor":"interest rate","sentiment":"negative","evidence":"Rising interest rate pressure squeezed margins."}],"links":[]}
+{"id":"c0_5","events":[{"stage":"result","anchor":"亏损","sentiment":"negative","evidence":"亏损扩大，经营承压。"}],"links":[]}
+{"id":"c1_0","events":[{"stage":"result","anchor":"Profit","sentiment":"neutral","evidence":"Profit remained unchanged."}],"links":[]}
+{"id":"c1_1","events":[{"stage":"result","anchor":"Sales","sentiment":"neutral","evidence":"Sales were in line with guidance."}],"links":[]}
+{"id":"c1_2","events":[{"stage":"result","anchor":"demand","sentiment":"neutral","evidence":"The demand survey comes out tomorrow."}],"links":[]}
+{"id":"c1_3","events":[{"stage":"result","anchor":"Costs","sentiment":"neutral","evidence":"Costs held steady this month."}],"links":[]}
+{"id":"c1_4","events":[{"stage":"result","anchor":"interest rate","sentiment":"neutral","evidence":"The interest rate stayed at two percent."}],"links":[]}
+{"id":"c1_5","events":[{"stage":"result","anchor":"利润","sentiment":"neutral","evidence":"年度利润与上年持平。"}],"links":[]}
+{"id":"c2_0","events":[{"stage":"result","anchor":"Profit","sentiment":"positive","evidence":"Profit exceeded expectations."}],"links":[]}
+{"id":"c2_1","events":[{"stage":"result","anchor":"Sales","sentiment":"positive","evidence":"Sales increased after the launch."}],"links":[]}
+{"id":"c2_2","events":[{"stage":"result","anchor":"Demand","sentiment":"positive","evidence":"Demand grew strongly."}],"links":[]}
+{"id":"c2_3","events":[{"stage":"result","anchor":"profit","sentiment":"positive","evidence":"Lower costs lifted profit."}],"links":[]}
+{"id":"c2_4","events":[{"stage":"result","anchor":"interest rate","sentiment":"positive","evidence":"The interest rate cut helped borrowers."}],"links":[]}
+{"id":"c2_5","events":[{"stage":"result","anchor":"销售额","sentiment":"positive","evidence":"销售额显著增长。"}],"links":[]}

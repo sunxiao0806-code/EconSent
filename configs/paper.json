@@ -1,0 +1,51 @@
+{
+  "paper": "A sentiment analysis method for economic news network based on large language model",
+  "profile": "paper",
+  "model": {
+    "llm_encoder": "ChatGLM3-6B",
+    "embedding_dim": 768,
+    "entity_embedding_dim": 768,
+    "max_context_length": 512,
+    "mean_pooling_window": 16,
+    "kg_hops": 2,
+    "noise_reduction_threshold": 0.1,
+    "knowledge_fusion_weight": 0.3,
+    "dropout": 0.1
+  },
+  "training": {
+    "optimizer": "AdamW",
+    "learning_rate": 2e-5,
+    "batch_size": 32,
+    "max_epochs": 200,
+    "early_stopping_patience": 10,
+    "seed": 42
+  },
+  "evaluation": {
+    "classification_averaging": "macro",
+    "classification_metrics": ["ACC", "PRE", "REC", "F1"],
+    "ranking_metrics": ["MRR", "nDCG@5", "nDCG@10"]
+  },
+  "datasets": {
+    "Snopes_and_Wikipedia": {
+      "total": 8600,
+      "train": 6880,
+      "val": 860,
+      "test": 860,
+      "split_ratio": "8:1:1",
+      "manual_verification_ratio": 0.15
+    },
+    "SemEval_2017_Task_4A": {
+      "total": 62617,
+      "train": 45299,
+      "val": 5034,
+      "test": 12284
+    },
+    "Financial_PhraseBank_AllAgree": {
+      "total": 2264,
+      "train": 1811,
+      "val": 226,
+      "test": 227,
+      "split_ratio": "8:1:1"
+    }
+  }
+}
