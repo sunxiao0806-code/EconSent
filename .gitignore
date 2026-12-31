@@ -1,0 +1,27 @@
+# Python artifacts
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.pytest_cache/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Experiment outputs and checkpoints
+runs/
+*.pt
+*.pth
+*.ckpt
+
+# Local datasets and pretrained models
+data/
+models/
+
+# OS & editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
